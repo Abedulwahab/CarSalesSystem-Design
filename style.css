@@ -1,0 +1,266 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef4f8;
+    color:#0f172a;
+}
+
+.page{
+    width:1200px;
+    min-height:720px;
+    margin:20px auto;
+    background:#ffffff;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(15,23,42,.15);
+}
+
+.header{
+    background:linear-gradient(135deg,#0f4c75,#0b2545);
+    color:white;
+    padding:24px 36px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.logo span{
+    background:#38bdf8;
+    padding:10px 13px;
+    border-radius:12px;
+}
+
+.nav{
+    display:flex;
+    gap:18px;
+    font-size:14px;
+    opacity:.95;
+}
+
+.content{
+    padding:35px;
+}
+
+.title{
+    font-size:34px;
+    color:#0f4c75;
+    margin-bottom:8px;
+}
+
+.subtitle{
+    color:#64748b;
+    margin-bottom:28px;
+    font-size:16px;
+}
+
+.login-layout{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    min-height:720px;
+}
+
+.login-left{
+    background:linear-gradient(135deg,#0f4c75,#06243d);
+    color:white;
+    padding:80px 70px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.login-left h1{
+    font-size:52px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.login-left p{
+    font-size:18px;
+    line-height:1.7;
+    color:#dbeafe;
+}
+
+.login-right{
+    padding:90px 65px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.card{
+    background:#ffffff;
+    border:1px solid #e2e8f0;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 22px rgba(15,23,42,.08);
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+label{
+    display:block;
+    font-size:14px;
+    color:#334155;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:13px 14px;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+    background:#f8fafc;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+.btn{
+    background:#0f4c75;
+    color:white;
+    border:none;
+    padding:13px 24px;
+    border-radius:10px;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn-light{
+    background:#e0f2fe;
+    color:#0f4c75;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+    margin-bottom:28px;
+}
+
+.stat-box{
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+    border-radius:18px;
+    padding:22px;
+}
+
+.stat-box h3{
+    color:#64748b;
+    font-size:15px;
+    margin-bottom:12px;
+}
+
+.stat-box p{
+    color:#0f4c75;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.car-card{
+    border:1px solid #e2e8f0;
+    border-radius:18px;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 8px 20px rgba(15,23,42,.07);
+}
+
+.car-img{
+    height:150px;
+    background:linear-gradient(135deg,#bae6fd,#0f4c75);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:52px;
+}
+
+.car-info{
+    padding:20px;
+}
+
+.car-info h3{
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.meta{
+    color:#64748b;
+    line-height:1.8;
+    font-size:14px;
+}
+
+.price{
+    color:#0f4c75;
+    font-size:22px;
+    font-weight:bold;
+    margin:12px 0;
+}
+
+.status{
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:999px;
+    background:#dcfce7;
+    color:#166534;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.layout-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:14px;
+}
+
+.table th{
+    background:#0f4c75;
+    color:white;
+    padding:14px;
+    text-align:left;
+}
+
+.table td{
+    padding:14px;
+    border-bottom:1px solid #e2e8f0;
+    color:#334155;
+}
+
+.footer-note{
+    margin-top:25px;
+    color:#64748b;
+    font-size:14px;
+}

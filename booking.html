@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Book Car</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <div class="logo"><span>📅</span> Car Booking</div>
+            <div class="nav"><div>Cars</div><div>Bookings</div><div>Logout</div></div>
+        </div>
+        <div class="content">
+            <h1 class="title">Book a Car for Viewing or Inspection</h1>
+            <p class="subtitle">This interface allows customers to reserve a car and choose a suitable appointment time.</p>
+            <div class="layout-2">
+                <div class="card">
+                    <div class="form-group">
+                        <label>Customer Name</label>
+                        <input type="text" placeholder="Enter customer name">
+                    </div>
+                    <div class="form-group">
+                        <label>Selected Car</label>
+                        <select>
+                            <option>Toyota Camry 2022</option>
+                            <option>Kia Sportage 2021</option>
+                            <option>Hyundai Sonata 2020</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Booking Date</label>
+                        <input type="date">
+                    </div>
+                    <div class="form-group">
+                        <label>Time Slot</label>
+                        <select>
+                            <option>10:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>02:00 PM</option>
+                        </select>
+                    </div>
+                    <button class="btn">Confirm Booking</button>
+                </div>
+                <div class="card">
+                    <h2>Booking Summary</h2><br>
+                    <p class="meta">The selected car will be reserved after confirming the booking. The customer can later cancel the booking or continue with the purchase process.</p>
+                    <br>
+                    <table class="table">
+                        <tr><th>Car</th><th>Status</th></tr>
+                        <tr><td>Toyota Camry</td><td>Available</td></tr>
+                        <tr><td>Kia Sportage</td><td>Available</td></tr>
+                        <tr><td>Hyundai Sonata</td><td>Available</td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

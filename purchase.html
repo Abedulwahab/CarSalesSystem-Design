@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Purchase Car</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <div class="logo"><span>💳</span> Purchase Management</div>
+            <div class="nav"><div>Cars</div><div>Sales</div><div>Reports</div></div>
+        </div>
+        <div class="content">
+            <h1 class="title">Complete Car Purchase</h1>
+            <p class="subtitle">This interface is used to complete a purchase and update the car status to sold.</p>
+            <div class="layout-2">
+                <div class="card">
+                    <div class="form-group"><label>Customer Name</label><input type="text" placeholder="Enter customer name"></div>
+                    <div class="form-group"><label>Customer Phone</label><input type="text" placeholder="Enter phone number"></div>
+                    <div class="form-group"><label>Selected Car</label><select><option>Toyota Camry 2022</option><option>Kia Sportage 2021</option></select></div>
+                    <div class="form-group"><label>Sale Price</label><input type="text" placeholder="Enter sale price"></div>
+                    <button class="btn">Complete Purchase</button>
+                </div>
+                <div class="card">
+                    <h2>Purchase Details</h2><br>
+                    <p class="meta">After completing the purchase, the selected car will be marked as sold and will no longer be available for booking or purchase.</p>
+                    <br>
+                    <table class="table">
+                        <tr><th>Field</th><th>Value</th></tr>
+                        <tr><td>Purchase Status</td><td>Ready</td></tr>
+                        <tr><td>Payment Type</td><td>Cash / Bank</td></tr>
+                        <tr><td>Car Status After Sale</td><td>Sold</td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
